@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tntcartfire",
+  "version": "1.1.0",
+  "name": "TNT Cart Fire",
+  "description": "Raya TNT'li maden arabasi koyunca onundeki bloga ates yakar.",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.tntcartfire.TntCartFire"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
